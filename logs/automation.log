@@ -1,0 +1,35 @@
+2026-02-04 12:44:17 [main] INFO  LoginTest - Loading configuration
+2026-02-04 12:44:17 [main] INFO  LoginTest - Initializing browser: chrome
+2026-02-04 12:44:23 [main] INFO  LoginTest - Browser launched successfully
+2026-02-04 12:44:25 [main] INFO  LoginTest - Starting login test with user: AmreenS
+2026-02-04 12:44:36 [main] INFO  LoginTest - Closing browser
+2026-02-04 12:57:17 [main] INFO  LoginTest - Loading configuration
+2026-02-04 12:57:17 [main] INFO  LoginTest - Initializing browser: chrome
+2026-02-04 12:57:21 [main] INFO  LoginTest - Browser launched successfully
+2026-02-04 12:57:23 [main] INFO  LoginTest - Starting login test with user: AmreenS
+2026-02-04 12:57:23 [main] INFO  LoginTest - Login test completed successfully
+2026-02-04 12:57:23 [main] INFO  LoginTest - Starting login test with user: Amreen
+2026-02-04 12:57:33 [main] INFO  LoginTest - Closing browser
+2026-02-04 12:57:57 [main] INFO  LoginTest - Loading configuration
+2026-02-04 12:57:57 [main] INFO  LoginTest - Initializing browser: chrome
+2026-02-04 12:58:01 [main] INFO  LoginTest - Browser launched successfully
+2026-02-04 12:58:02 [main] INFO  LoginTest - Starting login test with user: AmreenS
+2026-02-04 12:58:02 [main] INFO  LoginTest - Login test completed successfully
+2026-02-04 12:58:02 [main] INFO  LoginTest - Starting login test with user: Amreen
+2026-02-04 12:58:13 [main] INFO  LoginTest - Closing browser
+2026-02-04 12:59:44 [main] INFO  LoginTest - Loading configuration
+2026-02-04 12:59:44 [main] INFO  LoginTest - Initializing browser: chrome
+2026-02-04 12:59:53 [main] INFO  LoginTest - Browser launched successfully
+2026-02-04 12:59:54 [main] INFO  LoginTest - Starting login test with user: AmreenS
+2026-02-04 12:59:54 [main] INFO  LoginTest - View Button is Clickable
+2026-02-04 12:59:54 [main] INFO  LoginTest - Login test completed successfully
+2026-02-04 12:59:54 [main] INFO  LoginTest - Starting login test with user: Amreen
+2026-02-04 13:00:05 [main] INFO  LoginTest - Closing browser
+2026-02-04 13:02:28 [main] INFO  LoginTest - Loading configuration
+2026-02-04 13:02:28 [main] INFO  LoginTest - Initializing browser: chrome
+2026-02-04 13:02:33 [main] INFO  LoginTest - Browser launched successfully
+2026-02-04 13:02:34 [main] INFO  LoginTest - Starting login test with user: AmreenS
+2026-02-04 13:02:34 [main] INFO  LoginTest - View Button is Clickable
+2026-02-04 13:02:34 [main] INFO  LoginTest - Login test completed successfully
+2026-02-04 13:02:34 [main] INFO  LoginTest - Starting login test with user: Amreen
+2026-02-04 13:02:45 [main] INFO  LoginTest - Closing browser
